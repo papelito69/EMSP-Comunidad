@@ -22,6 +22,9 @@
         "sha256": "02f009f0ef14c042d3690cf7ddc55de6a2d9db3ce90ad438d584c9afa6cb18fe",
         "size": 82247
       },
+      "dependencies": [
+        "fabric-api"
+      ],
       "changelog": "",
       "date": "2026-12-17T00:31:57Z"
     },
