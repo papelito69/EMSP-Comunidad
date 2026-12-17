@@ -1,0 +1,29 @@
+{
+  "id": "easy-utility",
+  "name": "Easy Utility",
+  "description": "Treecapitator + VeinMiner + cosecha automática con replantado. Recogida automática de drops y durabilidad por bloque. Necesita Fabric API.",
+  "creator": "papelito69",
+  "kind": "mod",
+  "icon_url": null,
+  "gallery": [],
+  "versions": [
+    {
+      "version": "1.5.0",
+      "mc_versions": [
+        "26.4"
+      ],
+      "loaders": [
+        "fabric"
+      ],
+      "file": {
+        "url": "https://github.com/papelito69/emsp-mods/releases/download/easy-utility-1.5.0/easy-utility-1.5.0.jar",
+        "filename": "easy-utility-1.5.0.jar",
+        "sha512": "9bfa7c641092d71743f5e14dcc6bc66e73f505d7e29c2e13d5722f53f1c0c5a3bcdccb0e50a136782300c666eaf756f9f9d3cd17562e60401bb6fe1c861f7eeb",
+        "sha256": "02f009f0ef14c042d3690cf7ddc55de6a2d9db3ce90ad438d584c9afa6cb18fe",
+        "size": 82247
+      },
+      "changelog": "",
+      "date": "2026-12-17T00:31:57Z"
+    }
+  ]
+}
