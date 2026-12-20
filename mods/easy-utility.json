@@ -1,7 +1,7 @@
 {
   "id": "easy-utility",
   "name": "Easy Utility",
-  "description": "Treecapitator + VeinMiner + cosecha y plantado en masa con azada, recogida automática de drops y vista previa de shulkers, sacos, cofre de ender y mochilas.",
+  "description": "Treecapitator + VeinMiner + cosecha automática con replantado. Recogida automática de drops y durabilidad por bloque.",
   "creator": "papelito69",
   "kind": "mod",
   "icon_url": null,
@@ -45,6 +45,27 @@
       },
       "changelog": "",
       "date": "2026-12-17T00:33:47Z"
+    },
+    {
+      "version": "1.5.1",
+      "mc_versions": [
+        "26.4.1"
+      ],
+      "loaders": [
+        "fabric"
+      ],
+      "file": {
+        "url": "https://github.com/papelito69/emsp-mods/releases/download/easy-utility-1.5.1/easy-utility-1.5.1.jar",
+        "filename": "easy-utility-1.5.1.jar",
+        "sha512": "faf9d318ed3e347fb3db6a8144665c8a51472dd327f159e371d7e36dc5b5fbd8af12c5d969204a8be36f7fba4ebd3a0bb37f436107ccb459c6871bb692a9acfc",
+        "sha256": "42c941e34832073ee140ea8e6b552109fb3972f5b4681b5da29db8867e19db83",
+        "size": 82076
+      },
+      "dependencies": [
+        "fabric-api"
+      ],
+      "changelog": "",
+      "date": "2026-12-20T03:52:26Z"
     }
   ]
 }
