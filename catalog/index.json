@@ -1,24 +1,25 @@
 {
-  "updated_at": "2026-12-17T00:34:27Z",
+  "updated_at": "2026-12-20T03:52:47Z",
   "mods": [
     {
       "id": "easy-utility",
       "name": "Easy Utility",
-      "description": "Treecapitator + VeinMiner + cosecha y plantado en masa con azada, recogida automática de drops y vista previa de shulkers, sacos, cofre de ender y mochilas.",
+      "description": "Treecapitator + VeinMiner + cosecha automática con replantado. Recogida automática de drops y durabilidad por bloque.",
       "creator": "papelito69",
       "kind": "mod",
       "icon_url": null,
       "image": null,
-      "latest": "1.5.0",
+      "latest": "1.5.1",
       "mc_versions": [
         "1.20.1",
-        "26.4"
+        "26.4",
+        "26.4.1"
       ],
       "loaders": [
         "fabric",
         "forge"
       ],
-      "updated": "2026-12-17T00:33:47Z"
+      "updated": "2026-12-20T03:52:26Z"
     }
   ]
 }
