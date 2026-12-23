@@ -1,0 +1,32 @@
+{
+  "id": "cobblemon-definitive-arreglos",
+  "name": "Cobblemon Definitive: arreglos",
+  "description": "Evita que Cobblemon 1.8.4 expulse al jugador si llega un cambio de forma antes que el equipo (cable-mc/cobblemon#1897), que Cobbleloots 2.5.0-alpha.4 congele el mundo al generar terreno, y adapta Battle Tower 1.11.24 a Cobblemon 1.8.4.",
+  "creator": "papelito69",
+  "kind": "mod",
+  "icon_url": null,
+  "gallery": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "mc_versions": [
+        "1.21.1"
+      ],
+      "loaders": [
+        "fabric"
+      ],
+      "file": {
+        "url": "https://github.com/papelito69/emsp-mods/releases/download/cobblemon-definitive-arreglos-1.0.0/cobblemon-definitive-arreglos-1.0.0.jar",
+        "filename": "cobblemon-definitive-arreglos-1.0.0.jar",
+        "sha512": "7ba6b8a37ced0e017ee9cf0801b9765caf8246c3770b4f68448d1957425cb2a99ab1661d3e6011e76a463db32d0ebb0d0e0147d87d247155f9aff68cb6d3a45c",
+        "sha256": "fa21b4f800e859332826843e0e5664df24f3b88e85b1f8f385dc52bee5f70bd6",
+        "size": 4996
+      },
+      "dependencies": [
+        "cobblemon"
+      ],
+      "changelog": "Primera versión. Funciona aunque no tengas Cobbleloots o Battle Tower instalados.",
+      "date": "2026-12-23T23:20:37Z"
+    }
+  ]
+}
