@@ -66,6 +66,27 @@
       ],
       "changelog": "",
       "date": "2026-12-20T03:52:26Z"
+    },
+    {
+      "version": "1.6.0",
+      "mc_versions": [
+        "26.4.1"
+      ],
+      "loaders": [
+        "fabric"
+      ],
+      "file": {
+        "url": "https://github.com/papelito69/emsp-mods/releases/download/easy-utility-1.6.0/easy-utility-1.6.0.jar",
+        "filename": "easy-utility-1.6.0.jar",
+        "sha512": "133203738901b651936c9fddf94cb906b2a4ab2663ee26510128d4d061e300d33cb7c24cb88e41396bae1a41445f131aa22daf6c9268eb49ed2ce689d3566b3f",
+        "sha256": "11f2d685d2c1f3d9ad7dc64f68a820a372a76dece72099187a5fd9cfde97e6f2",
+        "size": 83167
+      },
+      "dependencies": [
+        "fabric-api"
+      ],
+      "changelog": "",
+      "date": "2026-12-23T02:51:28Z"
     }
   ]
 }
