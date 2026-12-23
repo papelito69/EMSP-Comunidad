@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-23T23:41:03Z",
+  "updated_at": "2026-12-23T23:41:09Z",
   "mods": [
+    {
+      "id": "pokemon-en-los-planetas",
+      "name": "Pokémon en los planetas",
+      "description": "Añade Pokémon salvajes a la Luna, Marte, Venus, Mercurio y Glacio de Ad Astra, y permite que sobrevivan sin oxígeno, con calor o con frío. Necesita los mods Cobblemon 1.8.4 y Ad Astra para Minecraft 1.21.1.",
+      "creator": "papelito69",
+      "kind": "datapack",
+      "icon_url": null,
+      "image": null,
+      "latest": "1.0.0",
+      "mc_versions": [
+        "1.21.1"
+      ],
+      "loaders": [],
+      "updated": "2026-12-23T23:38:26Z"
+    },
     {
       "id": "cobblemon-definitive-arreglos",
       "name": "Cobblemon Definitive: arreglos",
