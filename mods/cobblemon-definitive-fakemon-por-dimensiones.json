@@ -1,0 +1,33 @@
+{
+  "id": "cobblemon-definitive-fakemon-por-dimensiones",
+  "name": "Cobblemon Definitive: fakemon por dimensiones",
+  "description": "Hecho para el modpack Cobblemon Definitive. Lleva la mayoría de los fakemon a otras dimensiones y los quita del mundo normal. No incluye ningún fakemon ni archivos de sus packs: solo dice dónde aparecen, así que necesitas tener instalados los packs de fakemon y los mods de dimensiones.",
+  "creator": "papelito69",
+  "kind": "mod",
+  "icon_url": null,
+  "gallery": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "mc_versions": [
+        "1.21.1"
+      ],
+      "loaders": [
+        "fabric"
+      ],
+      "file": {
+        "url": "https://github.com/papelito69/emsp-mods/releases/download/cobblemon-definitive-fakemon-por-dimensiones-1.0.0/cobblemon-definitive-fakemon-por-dimensiones-1.0.0.jar",
+        "filename": "cobblemon-definitive-fakemon-por-dimensiones-1.0.0.jar",
+        "sha512": "30849ef0d07c0cac2dbc3d772827def311da62113ad3c7cab5ee8d981a4829ce646b62cf9592d49633727ccd3cfd829568468f217df399f6f086f6ef6e595c64",
+        "sha256": "aaf626ef89ed4d619eb3412df273f225ee4901605365d1784c8111bb8d3aedb9",
+        "size": 18985
+      },
+      "dependencies": [
+        "fabric-api",
+        "cobblemon"
+      ],
+      "changelog": "Primera versión.",
+      "date": "2026-12-24T04:39:20Z"
+    }
+  ]
+}
