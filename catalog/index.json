@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-24T04:48:19Z",
+  "updated_at": "2026-12-24T04:48:58Z",
   "mods": [
+    {
+      "id": "cobblemon-definitive-arreglos",
+      "name": "Cobblemon Definitive: arreglos",
+      "description": "Evita que Cobblemon 1.8.4 expulse al jugador si llega un cambio de forma antes que el equipo (cable-mc/cobblemon#1897), que Cobbleloots 2.5.0-alpha.4 congele el mundo al generar terreno, adapta Battle Tower 1.11.24 a Cobblemon 1.8.4 y oculta el minimapa de Xaero durante los combates.",
+      "creator": "papelito69",
+      "kind": "mod",
+      "icon_url": null,
+      "image": null,
+      "latest": "1.1.0",
+      "mc_versions": [
+        "1.21.1"
+      ],
+      "loaders": [
+        "fabric"
+      ],
+      "updated": "2026-12-24T04:40:38Z"
+    },
     {
       "id": "cobblemon-definitive-fakemon-por-dimensiones",
       "name": "Cobblemon Definitive: fakemon por dimensiones",
@@ -66,23 +83,6 @@
       ],
       "loaders": [],
       "updated": "2026-12-23T23:38:26Z"
-    },
-    {
-      "id": "cobblemon-definitive-arreglos",
-      "name": "Cobblemon Definitive: arreglos",
-      "description": "Evita que Cobblemon 1.8.4 expulse al jugador si llega un cambio de forma antes que el equipo (cable-mc/cobblemon#1897), que Cobbleloots 2.5.0-alpha.4 congele el mundo al generar terreno, y adapta Battle Tower 1.11.24 a Cobblemon 1.8.4.",
-      "creator": "papelito69",
-      "kind": "mod",
-      "icon_url": null,
-      "image": null,
-      "latest": "1.0.0",
-      "mc_versions": [
-        "1.21.1"
-      ],
-      "loaders": [
-        "fabric"
-      ],
-      "updated": "2026-12-23T23:20:37Z"
     },
     {
       "id": "easy-utility",
