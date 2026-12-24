@@ -1,0 +1,33 @@
+{
+  "id": "laboratorio-del-profesor-oak",
+  "name": "Laboratorio del Profesor Oak",
+  "description": "En cada mundo nuevo apareces en el laboratorio del Profesor Oak y eliges tu Pokémon inicial en las Poké Balls de su mesa. Necesita Cobblemon 1.8 y Fabric API para Minecraft 1.21.1.",
+  "creator": "papelito69",
+  "kind": "mod",
+  "icon_url": null,
+  "gallery": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "mc_versions": [
+        "1.21.1"
+      ],
+      "loaders": [
+        "fabric"
+      ],
+      "file": {
+        "url": "https://github.com/papelito69/emsp-mods/releases/download/laboratorio-del-profesor-oak-1.0.0/laboratorio-del-profesor-oak-1.0.0.jar",
+        "filename": "laboratorio-del-profesor-oak-1.0.0.jar",
+        "sha512": "c2c8280ef78b94dd4664c6f4803d7c65b265e87ef20a870d7acbeeb2eff134b2e35d905d5d151c238585121a703ac5708a3f837015dbddcf2350306b1c182e0d",
+        "sha256": "f65bebe32dc3df1058cee91b6d1874726178d9f4fbb76b75f6c1aa637a7b7cb4",
+        "size": 51736
+      },
+      "dependencies": [
+        "fabric-api",
+        "cobblemon"
+      ],
+      "changelog": "Primera versión.",
+      "date": "2026-12-24T04:37:49Z"
+    }
+  ]
+}
