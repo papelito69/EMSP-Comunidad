@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-24T04:48:58Z",
+  "updated_at": "2026-12-24T05:14:00Z",
   "mods": [
+    {
+      "id": "cobblemon-definitive-investigaciones",
+      "name": "Cobblemon Definitive: Investigaciones",
+      "description": "Añade tareas de investigación en español para 327 fakemon y entrega el libro de investigación después de elegir el inicial, una sola vez. También hace que cuenten la amistad, los niveles y las evoluciones. Necesita Cobblemon: Research Tasks 2.0. Contenido propio, licencia CC0.",
+      "creator": "papelito69",
+      "kind": "mod",
+      "icon_url": null,
+      "image": null,
+      "latest": "1.0.0",
+      "mc_versions": [
+        "1.21.1"
+      ],
+      "loaders": [
+        "fabric"
+      ],
+      "updated": "2026-12-24T05:09:17Z"
+    },
     {
       "id": "cobblemon-definitive-arreglos",
       "name": "Cobblemon Definitive: arreglos",
