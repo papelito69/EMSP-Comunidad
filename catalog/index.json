@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-23T23:41:09Z",
+  "updated_at": "2026-12-24T04:47:06Z",
   "mods": [
+    {
+      "id": "cobblemon-definitive-gimnasios",
+      "name": "Cobblemon Definitive: gimnasios",
+      "description": "Gimnasio de Brock para Cobblemon: un solo edificio por mundo, con entrenadores previos, combates dobles, medalla, MT y mapa para encontrarlo. Necesita Cobblemon 1.8 y Radical Cobblemon Trainers. Opcionales: Waystones, Cobblemon Pokemon Badges y Sophisticated Backpacks.",
+      "creator": "papelito69",
+      "kind": "mod",
+      "icon_url": null,
+      "image": null,
+      "latest": "1.0.0",
+      "mc_versions": [
+        "1.21.1"
+      ],
+      "loaders": [
+        "fabric"
+      ],
+      "updated": "2026-12-24T04:36:26Z"
+    },
     {
       "id": "pokemon-en-los-planetas",
       "name": "Pokémon en los planetas",
