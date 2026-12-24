@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-24T04:47:06Z",
+  "updated_at": "2026-12-24T04:47:47Z",
   "mods": [
+    {
+      "id": "laboratorio-del-profesor-oak",
+      "name": "Laboratorio del Profesor Oak",
+      "description": "En cada mundo nuevo apareces en el laboratorio del Profesor Oak y eliges tu Pokémon inicial en las Poké Balls de su mesa. Necesita Cobblemon 1.8 y Fabric API para Minecraft 1.21.1.",
+      "creator": "papelito69",
+      "kind": "mod",
+      "icon_url": null,
+      "image": null,
+      "latest": "1.0.0",
+      "mc_versions": [
+        "1.21.1"
+      ],
+      "loaders": [
+        "fabric"
+      ],
+      "updated": "2026-12-24T04:37:49Z"
+    },
     {
       "id": "cobblemon-definitive-gimnasios",
       "name": "Cobblemon Definitive: gimnasios",
