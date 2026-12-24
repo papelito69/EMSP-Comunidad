@@ -1,0 +1,35 @@
+{
+  "id": "cobblemon-definitive-gimnasios",
+  "name": "Cobblemon Definitive: gimnasios",
+  "description": "Gimnasio de Brock para Cobblemon: un solo edificio por mundo, con entrenadores previos, combates dobles, medalla, MT y mapa para encontrarlo. Necesita Cobblemon 1.8 y Radical Cobblemon Trainers. Opcionales: Waystones, Cobblemon Pokemon Badges y Sophisticated Backpacks.",
+  "creator": "papelito69",
+  "kind": "mod",
+  "icon_url": null,
+  "gallery": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "mc_versions": [
+        "1.21.1"
+      ],
+      "loaders": [
+        "fabric"
+      ],
+      "file": {
+        "url": "https://github.com/papelito69/emsp-mods/releases/download/cobblemon-definitive-gimnasios-1.0.0/cobblemon-definitive-gimnasios-1.0.0.jar",
+        "filename": "cobblemon-definitive-gimnasios-1.0.0.jar",
+        "sha512": "1b2887ed379d25259b5daff4bb8c9601e48d3c10df3ee0e70377416375d1cde01ac3b2f40ad3fb7b89582aeb1626f6ef55c8723cd25f1c51a029a52e8a63f14c",
+        "sha256": "6bedd70bb9583be06cab7c34394099674da8c1aa5429b8bc27c2f29919ba7701",
+        "size": 131870
+      },
+      "dependencies": [
+        "fabric-api",
+        "cobblemon",
+        "rctmod",
+        "rctapi"
+      ],
+      "changelog": "Primera versión: gimnasio de Brock.",
+      "date": "2026-12-24T04:36:26Z"
+    }
+  ]
+}
