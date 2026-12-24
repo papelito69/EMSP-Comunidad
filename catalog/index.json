@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-24T04:47:47Z",
+  "updated_at": "2026-12-24T04:48:19Z",
   "mods": [
+    {
+      "id": "cobblemon-definitive-fakemon-por-dimensiones",
+      "name": "Cobblemon Definitive: fakemon por dimensiones",
+      "description": "Hecho para el modpack Cobblemon Definitive. Lleva la mayoría de los fakemon a otras dimensiones y los quita del mundo normal. No incluye ningún fakemon ni archivos de sus packs: solo dice dónde aparecen, así que necesitas tener instalados los packs de fakemon y los mods de dimensiones.",
+      "creator": "papelito69",
+      "kind": "mod",
+      "icon_url": null,
+      "image": null,
+      "latest": "1.0.0",
+      "mc_versions": [
+        "1.21.1"
+      ],
+      "loaders": [
+        "fabric"
+      ],
+      "updated": "2026-12-24T04:39:20Z"
+    },
     {
       "id": "laboratorio-del-profesor-oak",
       "name": "Laboratorio del Profesor Oak",
