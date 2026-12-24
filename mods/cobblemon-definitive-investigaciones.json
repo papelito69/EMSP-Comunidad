@@ -1,0 +1,34 @@
+{
+  "id": "cobblemon-definitive-investigaciones",
+  "name": "Cobblemon Definitive: Investigaciones",
+  "description": "Añade tareas de investigación en español para 327 fakemon y entrega el libro de investigación después de elegir el inicial, una sola vez. También hace que cuenten la amistad, los niveles y las evoluciones. Necesita Cobblemon: Research Tasks 2.0. Contenido propio, licencia CC0.",
+  "creator": "papelito69",
+  "kind": "mod",
+  "icon_url": null,
+  "gallery": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "mc_versions": [
+        "1.21.1"
+      ],
+      "loaders": [
+        "fabric"
+      ],
+      "file": {
+        "url": "https://github.com/papelito69/emsp-mods/releases/download/cobblemon-definitive-investigaciones-1.0.0/cobblemon-definitive-investigaciones-1.0.0.jar",
+        "filename": "cobblemon-definitive-investigaciones-1.0.0.jar",
+        "sha512": "9cae67f57f1751d5583ce5457fe9717deb358ab8f7d8ab7f25a896580fda22d64c05959be0779b703a5d9b31b3fc7576e6bad91e31344bba1b813487d09f383a",
+        "sha256": "15698c3c850d21908227ea4d2af302b560d756a8099f0dde82e843f04e6da4d1",
+        "size": 36046
+      },
+      "dependencies": [
+        "fabric-api",
+        "cobblemon",
+        "cobblemon-research-tasks"
+      ],
+      "changelog": "Primera versión.",
+      "date": "2026-12-24T05:09:17Z"
+    }
+  ]
+}
