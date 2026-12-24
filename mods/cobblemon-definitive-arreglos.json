@@ -1,7 +1,7 @@
 {
   "id": "cobblemon-definitive-arreglos",
   "name": "Cobblemon Definitive: arreglos",
-  "description": "Evita que Cobblemon 1.8.4 expulse al jugador si llega un cambio de forma antes que el equipo (cable-mc/cobblemon#1897), que Cobbleloots 2.5.0-alpha.4 congele el mundo al generar terreno, y adapta Battle Tower 1.11.24 a Cobblemon 1.8.4.",
+  "description": "Evita que Cobblemon 1.8.4 expulse al jugador si llega un cambio de forma antes que el equipo (cable-mc/cobblemon#1897), que Cobbleloots 2.5.0-alpha.4 congele el mundo al generar terreno, adapta Battle Tower 1.11.24 a Cobblemon 1.8.4 y oculta el minimapa de Xaero durante los combates.",
   "creator": "papelito69",
   "kind": "mod",
   "icon_url": null,
@@ -27,6 +27,24 @@
       ],
       "changelog": "Primera versión. Funciona aunque no tengas Cobbleloots o Battle Tower instalados.",
       "date": "2026-12-23T23:20:37Z"
+    },
+    {
+      "version": "1.1.0",
+      "mc_versions": [
+        "1.21.1"
+      ],
+      "loaders": [
+        "fabric"
+      ],
+      "file": {
+        "url": "https://github.com/papelito69/emsp-mods/releases/download/cobblemon-definitive-arreglos-1.1.0/cobblemon-definitive-arreglos-1.1.0.jar",
+        "filename": "cobblemon-definitive-arreglos-1.1.0.jar",
+        "sha512": "f4ef2cbf9e2da34ee50b601d05ed6d37b9c56ec79429cc84acc7b6a07ff742599f7050282693f9bc4461e4f585926c80cb6acd308eddd04a974cf42825a26b39",
+        "sha256": "2dddce8a5a8cd5aef5436b9230926fb578ca4869bd78f9b34044afc20fade2a7",
+        "size": 5954
+      },
+      "changelog": "Oculta el minimapa de Xaero durante los combates de Cobblemon.",
+      "date": "2026-12-24T04:40:38Z"
     }
   ]
 }
